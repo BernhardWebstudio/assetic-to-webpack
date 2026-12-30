@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "change-case": "^3.0.2",
-    "commander": "^2.18.0",
+    "commander": "^15.1.0",
     "fs": "^0.0.1-security",
     "fs-extra": "^5.0.0",
     "glob": "^7.1.3",
